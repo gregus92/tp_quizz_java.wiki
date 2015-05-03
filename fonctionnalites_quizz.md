@@ -3,7 +3,7 @@
 1. En tant que Rédacteur : 
       * écrire le questionnaire
       *  Classer par thème
-      * Ecricre les réponses
+      * Ecrire les réponses
 
 1.  En tant que  joueur (membre) : 
       * s’enregistrer dans le système(nom utilisateur, mdp mail)
